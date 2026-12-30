@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "item": "riftbreaker:scrap_metal"
+    },
+    "title": "Pruned",
+    "description": "Wake up in the Void",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "riftbreaker:nexus"
+}

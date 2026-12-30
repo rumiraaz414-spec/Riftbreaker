@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  M",
+    " B ",
+    "I  "
+  ],
+  "key": {
+    "M": {
+      "item": "riftbreaker:mva_badge"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    },
+    "I": {
+      "item": "riftbreaker:chronium_ingot"
+    }
+  },
+  "result": {
+    "item": "riftbreaker:time_stick",
+    "count": 1
+  }
+}

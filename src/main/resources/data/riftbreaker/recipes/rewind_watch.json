@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "TCT",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "item": "riftbreaker:chronium_ingot"
+    },
+    "C": {
+      "item": "minecraft:clock"
+    },
+    "T": {
+      "item": "riftbreaker:temporal_circuit"
+    }
+  },
+  "result": {
+    "item": "riftbreaker:rewind_watch",
+    "count": 1
+  }
+}

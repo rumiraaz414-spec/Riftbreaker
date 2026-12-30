@@ -1,0 +1,25 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.5,
+  "downfall": 0.5,
+  "effects": {
+    "sky_color": 267276,
+    "fog_color": 731674,
+    "water_color": 2817946,
+    "water_fog_color": 329011,
+    "grass_color": 3984240,
+    "foliage_color": 3984240,
+    "particle": {
+      "options": {
+        "type": "minecraft:end_rod"
+      },
+      "probability": 0.008
+    }
+  },
+  "spawners": {
+    "monster": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": []
+}

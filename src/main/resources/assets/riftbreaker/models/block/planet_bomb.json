@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "riftbreaker:block/planet_bomb_side",
+    "top": "riftbreaker:block/planet_bomb_top",
+    "bottom": "riftbreaker:block/planet_bomb_side"
+  }
+}

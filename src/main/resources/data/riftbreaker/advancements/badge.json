@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "riftbreaker:mva_badge"
+    },
+    "title": "Agent Down",
+    "description": "Take an MVA Badge",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "riftbreaker:mva_badge"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "riftbreaker:nexus"
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BVB",
+    "ESE",
+    "BVB"
+  ],
+  "key": {
+    "B": {
+      "item": "riftbreaker:chronium_block"
+    },
+    "V": {
+      "item": "riftbreaker:void_core"
+    },
+    "E": {
+      "item": "riftbreaker:variant_essence"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "result": {
+    "item": "riftbreaker:matter_device",
+    "count": 1
+  }
+}

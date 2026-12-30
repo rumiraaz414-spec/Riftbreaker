@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VVV",
+    "ITI",
+    "III"
+  ],
+  "key": {
+    "V": {
+      "item": "riftbreaker:variant_essence"
+    },
+    "I": {
+      "item": "riftbreaker:chronium_ingot"
+    },
+    "T": {
+      "item": "riftbreaker:temporal_circuit"
+    }
+  },
+  "result": {
+    "item": "riftbreaker:variant_beacon",
+    "count": 1
+  }
+}

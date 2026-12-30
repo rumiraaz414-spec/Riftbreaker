@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "item": "riftbreaker:timeline_seed"
+    },
+    "title": "Put It All Back",
+    "description": "Restore the multiverse",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "riftbreaker:god_slayer"
+}

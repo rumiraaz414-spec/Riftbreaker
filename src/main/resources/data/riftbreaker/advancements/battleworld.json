@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "item": "riftbreaker:matter_device"
+    },
+    "title": "Battleworld",
+    "description": "Forge a world from the last two",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "riftbreaker:god_slayer"
+}

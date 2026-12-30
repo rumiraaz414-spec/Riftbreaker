@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "ITI",
+    " N "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glowstone_dust"
+    },
+    "I": {
+      "item": "riftbreaker:chronium_ingot"
+    },
+    "T": {
+      "item": "riftbreaker:temporal_circuit"
+    },
+    "N": {
+      "item": "minecraft:tnt"
+    }
+  },
+  "result": {
+    "item": "riftbreaker:reset_charge",
+    "count": 2
+  }
+}

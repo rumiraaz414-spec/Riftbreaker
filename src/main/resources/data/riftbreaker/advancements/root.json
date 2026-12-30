@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "riftbreaker:raw_chronium"
+    },
+    "title": "Riftbreaker",
+    "description": "Mine Chronium ore",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "background": "minecraft:textures/block/deepslate_tiles.png"
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "riftbreaker:raw_chronium"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

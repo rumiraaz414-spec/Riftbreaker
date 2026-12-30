@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "item": "riftbreaker:world_heart"
+    },
+    "title": "Heart of Everything",
+    "description": "Defeat the God of the Multiverse",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "riftbreaker:end_of_time"
+}

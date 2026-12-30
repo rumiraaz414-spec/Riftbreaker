@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BNB",
+    "NSN",
+    "BNB"
+  ],
+  "key": {
+    "B": {
+      "item": "riftbreaker:chronium_block"
+    },
+    "N": {
+      "item": "minecraft:tnt"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "result": {
+    "item": "riftbreaker:planet_bomb",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "item": "riftbreaker:planet_bomb"
+    },
+    "title": "World Ender",
+    "description": "Destroy a universe",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "riftbreaker:first_rift"
+}

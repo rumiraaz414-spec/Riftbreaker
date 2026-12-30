@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IGI",
+    "TMT",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "riftbreaker:chronium_ingot"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "T": {
+      "item": "riftbreaker:temporal_circuit"
+    },
+    "M": {
+      "item": "riftbreaker:mva_badge"
+    }
+  },
+  "result": {
+    "item": "riftbreaker:tempad",
+    "count": 1
+  }
+}

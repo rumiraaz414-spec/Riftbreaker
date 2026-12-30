@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "IRI",
+    " T "
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:stone_button"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "T": {
+      "item": "riftbreaker:temporal_circuit"
+    }
+  },
+  "result": {
+    "item": "riftbreaker:detonator",
+    "count": 1
+  }
+}

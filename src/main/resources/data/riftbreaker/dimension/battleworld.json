@@ -1,0 +1,19 @@
+{
+  "type": "riftbreaker:battleworld",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:overworld",
+    "biome_source": {
+      "type": "minecraft:checkerboard",
+      "scale": 4,
+      "biomes": [
+        "minecraft:plains",
+        "riftbreaker:overrun",
+        "minecraft:desert",
+        "riftbreaker:long_winter",
+        "minecraft:badlands",
+        "minecraft:mushroom_fields"
+      ]
+    }
+  }
+}

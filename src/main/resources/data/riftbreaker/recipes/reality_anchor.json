@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OEO",
+    " B ",
+    "OOO"
+  ],
+  "key": {
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "B": {
+      "item": "riftbreaker:chronium_block"
+    }
+  },
+  "result": {
+    "item": "riftbreaker:reality_anchor",
+    "count": 1
+  }
+}

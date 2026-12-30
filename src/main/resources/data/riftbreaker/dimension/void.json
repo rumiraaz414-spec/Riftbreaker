@@ -1,0 +1,30 @@
+{
+  "type": "riftbreaker:void",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "riftbreaker:void",
+      "features": false,
+      "lakes": false,
+      "layers": [
+        {
+          "block": "minecraft:bedrock",
+          "height": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "height": 120
+        },
+        {
+          "block": "minecraft:soul_soil",
+          "height": 4
+        },
+        {
+          "block": "minecraft:coarse_dirt",
+          "height": 3
+        }
+      ],
+      "structure_overrides": []
+    }
+  }
+}

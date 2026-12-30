@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "riftbreaker:rift_device"
+    },
+    "title": "Break the Rules",
+    "description": "Craft a Rift Device",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "riftbreaker:rift_device"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "riftbreaker:root"
+}

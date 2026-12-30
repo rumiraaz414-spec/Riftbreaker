@@ -1,0 +1,26 @@
+{
+  "type": "riftbreaker:mva",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "riftbreaker:mva",
+      "features": false,
+      "lakes": false,
+      "layers": [
+        {
+          "block": "minecraft:bedrock",
+          "height": 1
+        },
+        {
+          "block": "minecraft:stone",
+          "height": 120
+        },
+        {
+          "block": "minecraft:smooth_sandstone",
+          "height": 7
+        }
+      ],
+      "structure_overrides": []
+    }
+  }
+}

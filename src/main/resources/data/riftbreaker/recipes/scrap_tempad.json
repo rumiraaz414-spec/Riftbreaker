@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "riftbreaker:scrap_metal"
+    },
+    {
+      "item": "riftbreaker:scrap_metal"
+    },
+    {
+      "item": "riftbreaker:scrap_metal"
+    },
+    {
+      "item": "riftbreaker:scrap_metal"
+    },
+    {
+      "item": "riftbreaker:void_core"
+    },
+    {
+      "item": "riftbreaker:temporal_circuit"
+    }
+  ],
+  "result": {
+    "item": "riftbreaker:scrap_tempad"
+  }
+}

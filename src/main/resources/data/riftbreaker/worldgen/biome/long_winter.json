@@ -1,0 +1,54 @@
+{
+  "has_precipitation": true,
+  "temperature": -0.7,
+  "downfall": 0.5,
+  "effects": {
+    "sky_color": 10467540,
+    "fog_color": 13625087,
+    "water_color": 3750089,
+    "water_fog_color": 329011,
+    "grass_color": 8434839,
+    "foliage_color": 8434839,
+    "particle": {
+      "options": {
+        "type": "minecraft:snowflake"
+      },
+      "probability": 0.008
+    }
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:stray",
+        "weight": 60,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "minecraft:skeleton",
+        "weight": 20,
+        "minCount": 2,
+        "maxCount": 4
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "riftbreaker:chronium_ore"
+    ],
+    [],
+    [],
+    [],
+    [
+      "minecraft:freeze_top_layer"
+    ]
+  ]
+}

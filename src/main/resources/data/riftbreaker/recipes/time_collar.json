@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "N N",
+    " T "
+  ],
+  "key": {
+    "I": {
+      "item": "riftbreaker:chronium_ingot"
+    },
+    "N": {
+      "item": "minecraft:iron_ingot"
+    },
+    "T": {
+      "item": "riftbreaker:temporal_circuit"
+    }
+  },
+  "result": {
+    "item": "riftbreaker:time_collar",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IVI",
+    "VSV",
+    "IVI"
+  ],
+  "key": {
+    "I": {
+      "item": "riftbreaker:chronium_ingot"
+    },
+    "V": {
+      "item": "riftbreaker:variant_essence"
+    },
+    "S": {
+      "item": "minecraft:oak_sapling"
+    }
+  },
+  "result": {
+    "item": "riftbreaker:timeline_seed",
+    "count": 1
+  }
+}

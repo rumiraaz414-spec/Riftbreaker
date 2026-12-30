@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IAI",
+    "ATA",
+    "IEI"
+  ],
+  "key": {
+    "I": {
+      "item": "riftbreaker:chronium_ingot"
+    },
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "T": {
+      "item": "riftbreaker:temporal_circuit"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    }
+  },
+  "result": {
+    "item": "riftbreaker:rift_device",
+    "count": 1
+  }
+}
